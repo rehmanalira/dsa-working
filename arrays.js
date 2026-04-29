@@ -22,3 +22,4 @@ console.log(max);
 console.log("sum is" + sum);
 console.log("mins is" + max);
 // console.log("sum is" + min);
+// Two sum problem DOne
